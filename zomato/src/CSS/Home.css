@@ -1,0 +1,83 @@
+.page1 {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.page1 video {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    left: 0%;
+    top: 0%;
+    object-fit: cover;
+    z-index: -1;
+   
+}
+.page1-text {
+    position: absolute;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 10%;
+    top: 0%;
+    left: 0%;
+    color: white;
+    gap: 15px;
+    /* background: linear-gradient(179.87deg, #1c1c1c00, #1c1c1c); */
+    z-index: 1;
+}
+.page1-text .logo {
+    height:38px;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+.page1-text h1,p{
+    font-family: 'Outfit';
+}
+.page1-text p{
+    font-size: larger;
+}
+.page1-text h1{
+    font-size: 40px;
+}
+.downloadapp{
+    text-align: center;
+    display: flex;
+    /* flex-direction: row; */
+    /* position: absolute; */
+    z-index: 1;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    bottom: 10%;
+    gap: 25px;
+}
+.downloadapp .gplay,.appstore{
+    max-width: 100%;
+    height: 50px;
+    transition: transform .2s ease;
+}
+.downloadapp .gplay:hover,.appstore:hover{
+   transform: scale(1.1);
+}
+
+.scrolldiv{
+   animation: jump 1s infinite ease-out;
+   display: flex;
+   justify-content: center;
+   text-align: center;
+   align-items: center;
+   cursor: pointer;
+}
+.scroll{
+    max-width: fit-content;
+    height: inherit;
+    font-weight: 500;
+}
